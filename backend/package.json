@@ -1,0 +1,33 @@
+{
+  "name": "our-voice-our-rights-backend",
+  "version": "1.0.0",
+  "description": "Backend API for MGNREGA dashboard",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "etl": "node src/scripts/etl.js",
+    "migrate": "node src/scripts/migrate.js",
+    "seed": "node src/scripts/seed.js",
+    "seed-all": "node src/scripts/seedAllStates.js",
+    "check-db": "node src/scripts/check-db.js"
+  },
+  "keywords": ["mgnrega", "api", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "axios": "^1.6.2",
+    "node-cron": "^3.0.3",
+    "winston": "^3.11.0",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
